@@ -5,11 +5,13 @@ class Solution {
 
         int leftMax = 0;
         int rightMax = 0;
+
         int total = 0;
+        
         int l = 0;
         int r = n-1;
 
-        while(l<r){
+        while(l < r ){
             //checking right side boundary 
             if(height[l] <= height[r]){
                 //check if left boundary exists
@@ -45,6 +47,7 @@ class Solution {
 
 
         //brute force tc : O(3n) sc : O(2n)
+        
         // int[] prefMax = new int[n];
         // int[] suffMax = new int[n];
 
